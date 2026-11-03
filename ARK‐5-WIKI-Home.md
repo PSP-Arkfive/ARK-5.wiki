@@ -1,14 +1,14 @@
 Welcome to the ARK-5 wiki!
 
 For Users:
-- Getting Started
-- The XMB
-- The Custom Launcher
-- ISO backups and homebrew
-- Custom Firmware Settings
-- Plugin Management
-- Recovery
-- Time Machine
+- [Getting Started](https://github.com/PSP-Arkfive/ARK-5/wiki/Getting-Started)
+- [The XMB](https://github.com/PSP-Arkfive/ARK-5/wiki/The-XMB)
+- [The Custom Launcher]()
+- [ISO backups and homebrew]()
+- [Custom Firmware Settings]()
+- [Plugin Management]()
+- [Recovery]()
+- [Time Machine]()
 
 
 
