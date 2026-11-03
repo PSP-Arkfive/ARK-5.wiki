@@ -1,7 +1,7 @@
 # Introduction
 The official graphical interface of the PSP is the Cross Media Bar (XMB for short) made by Sony.
 
-[pic_0000.bmp](https://github.com/user-attachments/files/34343081/pic_0000.bmp)
+![XMB](https://github.com/user-attachments/files/34343081/pic_0000.bmp)
 
 
 
