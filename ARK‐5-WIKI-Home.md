@@ -10,7 +10,7 @@ For Users:
 - Custom Firmware Settings
 - Plugin Management
 - Recovery
-- Installing and using older CFW
+- Time Machine
 
 
 
