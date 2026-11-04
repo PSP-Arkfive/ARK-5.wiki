@@ -113,6 +113,18 @@ This section lets you manage custom launcher configuration.
 - Default Menu: choose which menu to show as the defaul when the launcher starts. Game Manager or File Manager.
 - Sort Entries by Name: if enabled then entries in both Game and File managers will be sorted in alphabetical order.
 - Fast Scroll Speed: controls the fast scrolling speed of the game screen.
+- Show FPS: display the current FPS value in the lower right corner of the screen.
+- Text Glow: control the intensity of text background glow (or disable it entirely).
+- Screensaver time: amount of time (in seconds) of inactivity that has to pass before screensaver kicks in.
+- Force Update: forces the launcher to download an ARK update even if the system reports being on the latest version.
+- Display Battery Percent: display the current battery percentage next to the battery symbol in the top right corner of the screen.
+- Start Button Behavior: choose the behavior of the start button in the Game section. Choose between opening currently selected game, last game and a random game.
+- Autoboot last game: automatically boot last played game when the launcher start.
+- System Menu Size: size of the icons in the main menu. Depending on the size there are more or less icons on screen at once.
+- ICON0 in Browser: displays ICON0.PNG from games or folders in File Browser.
+- Redirect ms0 to ef0: redirect memory stick access to internal storage on games launched from internal storage. Only available to consoles with ef0 (PSP Go and PS Vita).
+- Show Game Path: display the full game path in Game Manager. Only available to consoles with ef0 (PSP Go and PS Vita).
+
 
 
 
