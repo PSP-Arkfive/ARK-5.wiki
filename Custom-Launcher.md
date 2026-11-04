@@ -51,6 +51,9 @@ Pressing the Triangle button will bring up the Main Menu, which you can use to c
 - Game Manager: used to launch games and apps.
 - File Manager: used to browse local files and folders and doing basic file operations.
 - Network Manager: used to enable/disable FTP server as well as checking for updates.
+- Custom Firmware Settings: configuration menu for ARK Settings.
+- Plugin Manager: configuration menu for installed plugins.
+- Menu Settings: configuration menu for custom launcher settings.
 
 ![pic_0007.bmp](https://github.com/user-attachments/files/34375580/pic_0007.bmp)
 
@@ -74,9 +77,42 @@ The network manager allows you to enable and disable an FTP server, as well as c
 
 ![pic_0011.bmp](https://github.com/user-attachments/files/34377139/pic_0011.bmp)
 
+![pic_0014.bmp](https://github.com/user-attachments/files/34379376/pic_0014.bmp)
+
+
+# Custom Firmware Settings
+Manage ARK configuration.
+
+![pic_0015.bmp](https://github.com/user-attachments/files/34379634/pic_0015.bmp)
+
+More information [here](url).
+
+
+# Plugin Manager
+Allows to enable, disable and remove (deconfigure) installed plugins.
+
+![pic_0016.bmp](https://github.com/user-attachments/files/34379671/pic_0016.bmp)
+
+More information on how to install and configure plugins [here](url).
 
 
 # Menu Settings
+This section lets you manage custom launcher configuration.
+
+![pic_0016.bmp](https://github.com/user-attachments/files/34379709/pic_0016.bmp)
+
+- Language: default uses the system's language, otherwise you can pick a custom one.
+- Skip gameboot: skips the confirmation screen and splash screen when launching a game.
+- Font style: choose between the various system fonts available.
+- Scan category entries: scan subfolders for categorized content. Applies to Game Manager.
+- Show DLC files: show or hide DLC files and folders. Applies to Game Manager.
+- Show hidden: show or hide UNIX-style hidden files (files that start with a dot `.`), applies to Game and File managers.
+- Show file size: show a file's size (stylized in KB, MB, GB). Applies to File Manager.
+- Swap X and O buttons: select which button to use for confirm or cancel. Applies to Custom Launcher only, does not affect other parts of the system, use the equivalent CFW setting for that.
+- Menu Animation: selection of background animations for the custom launcher.
+- Default Menu: choose which menu to show as the defaul when the launcher starts. Game Manager or File Manager.
+- Sort Entries by Name: if enabled then entries in both Game and File managers will be sorted in alphabetical order.
+- Fast Scroll Speed: controls the fast scrolling speed of the game screen.
 
 
 
