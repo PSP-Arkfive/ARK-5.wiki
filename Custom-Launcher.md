@@ -56,6 +56,27 @@ Pressing the Triangle button will bring up the Main Menu, which you can use to c
 
 
 # File Manager
+The file manager allows for basic file manipulation such as copying, moving or deleting entire files and folders.
+
+![pic_0008.bmp](https://github.com/user-attachments/files/34376129/pic_0008.bmp)
+
+Use the square button to select or deselect files and folders.
+
+![pic_0009.bmp](https://github.com/user-attachments/files/34376148/pic_0009.bmp)
+
+The L Trigger will bring up an options submenu that will let you operate on the files and folders.
+
+![pic_0010.bmp](https://github.com/user-attachments/files/34376651/pic_0010.bmp)
+
+
+# Network Manager
+The network manager allows you to enable and disable an FTP server, as well as checking for ARK updates.
+
+![pic_0011.bmp](https://github.com/user-attachments/files/34377139/pic_0011.bmp)
+
+
+
+# Menu Settings
 
 
 
