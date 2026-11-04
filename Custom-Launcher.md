@@ -44,6 +44,21 @@ In the info section you can view some information about the game, some of it whi
 ![pic_0006.bmp](https://github.com/user-attachments/files/34375035/pic_0006.bmp)
 
 
+# Main Menu
+Pressing the Triangle button will bring up the Main Menu, which you can use to change between screens.
+<p> The launcher contains the following available screens:
+
+- Game Manager: used to launch games and apps.
+- File Manager: used to browse local files and folders and doing basic file operations.
+- Network Manager: used to enable/disable FTP server as well as checking for updates.
+
+![pic_0007.bmp](https://github.com/user-attachments/files/34375580/pic_0007.bmp)
+
+
+# File Manager
+
+
+
 # Alternative Launchers
 <p>There have been many custom launchers made in the past for earlier ARK versions (ARK-2) and many shell launchers for PSP.
 <p>There can also be new alternative launchers made by other developers, I will cover how to replace the launcher.
