@@ -54,6 +54,7 @@ Pressing the Triangle button will bring up the Main Menu, which you can use to c
 - Custom Firmware Settings: configuration menu for ARK Settings.
 - Plugin Manager: configuration menu for installed plugins.
 - Menu Settings: configuration menu for custom launcher settings.
+- Exit: several exiting options (such as exit launcher, shutdown or reboot console, etc).
 
 ![pic_0007.bmp](https://github.com/user-attachments/files/34375580/pic_0007.bmp)
 
@@ -126,8 +127,20 @@ This section lets you manage custom launcher configuration.
 - Show Game Path: display the full game path in Game Manager. Only available to consoles with ef0 (PSP Go and PS Vita).
 
 
+# Exit
+Here you can exit from the launcher, shutdown or reboot the console, or suspend the console.
+
+![pic_0013.bmp](https://github.com/user-attachments/files/34384765/pic_0013.bmp)
+
+
+# ARK-X launcher
+On PS Vita Standalone installations, ARK-X is a special ARK installation that is used exclusively for loading PS1 games using the official PS1 emulator for PS Vita.
+<p>Due to the limitations and constraints of this environment, a specialized launcher is used for running games.
+<p>This launcher, called xMenu, is simple and similar in functionality to the Game Manager of the regular Custom launcher.
 
 
 # Alternative Launchers
 <p>There have been many custom launchers made in the past for earlier ARK versions (ARK-2) and many shell launchers for PSP.
-<p>There can also be new alternative launchers made by other developers, I will cover how to replace the launcher.
+<p>There can also be new alternative launchers made by other developers.
+<p>To replace the custom launcher you have to install the VBOOT.PBP (and any other file) to /PSP/SAVEDATA/ARK_01234/.
+<p>You must also delete THEME.ARK for the ARK updater to not replace the custom launcher on next update.
