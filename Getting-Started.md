@@ -16,4 +16,4 @@ ARK-5 is the latest evolution of the ARK CFW family, focusing on ease of use, bl
 
 - Lots of fixes and improvements, almost every source file has been revisited, refactored, rewritten or restructured.
 
-ARK-5 itself is just a Custom FirmWare, it needs to be packaged, installed and loaded. For that we use FasterARK, a HUB where you can install the CFW and any other extras. More information here: https://github.com/PSP-Arkfive/FasterARK
+For more information on how to install ARK-5 onto your console: https://github.com/PSP-Arkfive/FasterARK
