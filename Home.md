@@ -8,7 +8,6 @@ For Users:
 - [Custom Firmware Settings]()
 - [Plugin Management]()
 - [Recovery]()
-- [Time Machine]()
 
 
 
