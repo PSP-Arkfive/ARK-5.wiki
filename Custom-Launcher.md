@@ -1,0 +1,49 @@
+Alongside other XMB custom extras you will find an entry for the custom launcher. A homebrew alternative to the XMB.
+<p>For PS Vita users on Standalone installs the XMB is not available and thus the custom launcher is always used instead.
+<p>ARK has two custom launchers the main one is appropriately named arkMenu.
+<p>And a special one named xMenu also exists for PS Vita Standalone ARK-X installation.
+<p>In this page we will cover their usage, focusing mostly on the main launcher.
+
+# Control
+- The accept button by default is X, this is configurable.
+- The cancel button by default is Circle, this is configurable.
+- Pressing Triangle brings up the Main Menu.
+- Pressing L trigger brings up an options submenu (Game and File managers only).
+- Pressing Select reloads the current screen (Game and File managers only).
+- Pressing HOME/PS button enters screensaver mode.
+- Use the D-Pad to move around.
+- Other buttons might depend on the screen.
+
+# Game Manager
+The very first screen you are presented with is the Game Manager, the primary use for the custom launcher.
+<p>Games are categorized in three columns: PSP Games, PSP Homebrew and PS1 Games.
+
+![pic_0001.bmp](https://github.com/user-attachments/files/34372943/pic_0001.bmp)
+- PSP games, in both ISO and PSN formats, are placed in the left column.
+
+![pic_0002.bmp](https://github.com/user-attachments/files/34372966/pic_0002.bmp)
+- PSP homebrew is placed in the middle column.
+
+![pic_0003.bmp](https://github.com/user-attachments/files/34372972/pic_0003.bmp)
+- PS1 games are placed in the right column.
+
+Pressing the accept button will load up a confirmation screen.
+<p>The confirmation screen displays the game's preview video (if any) and background images (if any).
+<p>Pressing the accept button will launch the game, pressing the cancel button will return you to the game's screen.
+
+![pic_0004.bmp](https://github.com/user-attachments/files/34374608/pic_0004.bmp)
+
+<p><p>
+Back in the games screen, pressing the L trigger will bring up an options submenu.
+
+![pic_0005.bmp](https://github.com/user-attachments/files/34374616/pic_0005.bmp)
+
+In the info section you can view some information about the game, some of it which can be very helpful such as the Game ID and file path.
+<p>Pressing the accept button will copy the highlighted information (i.e. the game's ID) to a clipboard, this can be helpful for per-game plugin installation.
+
+![pic_0006.bmp](https://github.com/user-attachments/files/34375035/pic_0006.bmp)
+
+
+# Alternative Launchers
+<p>There have been many custom launchers made in the past for earlier ARK versions (ARK-2) and many shell launchers for PSP.
+<p>There can also be new alternative launchers made by other developers, I will cover how to replace the launcher.
