@@ -24,13 +24,15 @@ The regular USB charge setting only works when the console is in USB mode in the
 
 
 # CPU Clock in Game
-Change the CPU clock speed (in MHz) when in-game. Any value above 333MHz is overclocking and can have varying effects on stability.
-<p>The higher the clock speed the more battery is consumed.
+Change the CPU clock speed (in MHz) when in-game.
+<p>The higher the clock speed the better performance at the expense of more battery consumed.
+<p>Warning: Any value above 333MHz is overclocking and can have varying effects on stability, including glitches and crashes.
 
 
 # CPU Clock in XMB
-Change the CPU clock speed (in MHz) when in the XMB. Any value above 333MHz is overclocking and can have varying effects on stability.
-<p>The higher the clock speed the more battery is consumed.
+Change the CPU clock speed (in MHz) when in the XMB.
+<p>The higher the clock speed the better performance at the expense of more battery consumed.
+<p>Warning: Any value above 333MHz is overclocking and can have varying effects on stability, including glitches and crashes.
 
 
 # Overclock Values
