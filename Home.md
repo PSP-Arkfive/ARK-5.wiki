@@ -7,7 +7,7 @@ For Users:
 - [Installing Software](https://github.com/PSP-Arkfive/ARK-5/wiki/Installing-Software)
 - [Custom Firmware Settings](https://github.com/PSP-Arkfive/ARK-5/wiki/Custom-Firmware-Settings)
 - [Plugin Management](https://github.com/PSP-Arkfive/ARK-5/wiki/Plugin-Management)
-- [Recovery]()
+- [Recovery](https://github.com/PSP-Arkfive/ARK-5/wiki/Recovery)
 
 
 
