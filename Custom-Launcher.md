@@ -72,6 +72,16 @@ The L Trigger will bring up an options submenu that will let you operate on the 
 
 ![pic_0010.bmp](https://github.com/user-attachments/files/34376651/pic_0010.bmp)
 
+Pressing the accept button on a file opens it, the launcher is capable of opening the following file types:
+
+- `Games`: in EBOOT.PBP, ISO or any of the Compressed ISO formats supported by ARK.
+- `Photos`: in JPG, PNG and BMP formats.
+- `Music`: in MP3 format.
+- `Video`: in MPS/PMF format.
+- `Archives`: in ZIP, RAR, TAR, GZ and 7Z formats.
+- `Themes`: in THEME.ARK format.
+- `Text`: plain text files with the following extensions: txt, cfg, ini, log, py, lua.
+- `Executables`: files in PRX format, can be installed as plugins or loaded immidiately.
 
 # Network Manager
 The network manager allows you to enable and disable an FTP server, as well as checking for ARK updates.
