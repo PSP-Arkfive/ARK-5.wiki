@@ -5,7 +5,7 @@ For Users:
 - [The XMB](https://github.com/PSP-Arkfive/ARK-5/wiki/The-XMB)
 - [The Custom Launcher](https://github.com/PSP-Arkfive/ARK-5/wiki/Custom-Launcher)
 - [Installing Software](https://github.com/PSP-Arkfive/ARK-5/wiki/Installing-Software)
-- [Custom Firmware Settings]()
+- [Custom Firmware Settings](https://github.com/PSP-Arkfive/ARK-5/wiki/Custom-Firmware-Settings)
 - [Plugin Management]()
 - [Recovery]()
 
