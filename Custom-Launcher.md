@@ -48,13 +48,13 @@ In the info section you can view some information about the game, some of it whi
 Pressing the Triangle button will bring up the Main Menu, which you can use to change between screens.
 <p> The launcher contains the following available screens:
 
-- Game Manager: used to launch games and apps.
-- File Manager: used to browse local files and folders and doing basic file operations.
-- Network Manager: used to enable/disable FTP server as well as checking for updates.
-- Custom Firmware Settings: configuration menu for ARK Settings.
-- Plugin Manager: configuration menu for installed plugins.
-- Menu Settings: configuration menu for custom launcher settings.
-- Exit: several exiting options (such as exit launcher, shutdown or reboot console, etc).
+- `Game Manager`: used to launch games and apps.
+- `File Manager`: used to browse local files and folders and doing basic file operations.
+- `Network Manager`: used to enable/disable FTP server as well as checking for updates.
+- `Custom Firmware Settings`: configuration menu for ARK Settings.
+- `Plugin Manager`: configuration menu for installed plugins.
+- `Menu Settings`: configuration menu for custom launcher settings.
+- `Exit`: several exiting options (such as exit launcher, shutdown or reboot console, etc).
 
 ![pic_0007.bmp](https://github.com/user-attachments/files/34375580/pic_0007.bmp)
 
