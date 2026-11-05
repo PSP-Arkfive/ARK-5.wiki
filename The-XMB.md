@@ -53,7 +53,7 @@ In the extras section (or games section if there is no extras section) you can f
 
 ![pic_0010.bmp](https://github.com/user-attachments/files/34343931/pic_0010.bmp)
 
-More information about the different custom firmware settings [here](url).
+More information about the different custom firmware settings [here](https://github.com/PSP-Arkfive/ARK-5/wiki/Custom-Firmware-Settings).
 
 
 # Plugin Management
