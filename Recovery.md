@@ -9,4 +9,4 @@ The ultimate recovery tool, it can unbrick your console even if the firmware is 
 <p>If New cIPL is installed you can boot into DC-ARK by powering on the console while holding the L trigger.
 <p>In case that New cIPL is not installed or is damaged you will need either a Pandora Battery or a Baryon Sweeper.
 <p>Once booted into DC-ARK you can re-install 6.61 ARK, 6.61 stock, testdrive 6.61 ARK without installing and doing some other nand operations.
-<p>For more information on installation and usage: https://github.com/PSP-Arkfive/Despertar-Del-Cementerio
+<p>For more information on installation and usage check out [DC10's Page](https://github.com/PSP-Arkfive/Despertar-Del-Cementerio)
