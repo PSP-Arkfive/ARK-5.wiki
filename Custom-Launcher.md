@@ -74,7 +74,7 @@ The L Trigger will bring up an options submenu that will let you operate on the 
 
 Pressing the accept button on a file opens it, the launcher is capable of opening the following file types:
 
-- `Games`: in EBOOT.PBP, ISO or any of the Compressed ISO formats supported by ARK.
+- `Games`: in PBP, ISO or any of the Compressed ISO formats supported by ARK.
 - `Photos`: in JPG, PNG and BMP formats.
 - `Music`: in MP3 format.
 - `Video`: in MPS/PMF format.
