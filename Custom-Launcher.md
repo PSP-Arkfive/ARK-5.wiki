@@ -86,7 +86,7 @@ Manage ARK configuration.
 
 ![pic_0015.bmp](https://github.com/user-attachments/files/34379634/pic_0015.bmp)
 
-More information [here](url).
+More information [here](https://github.com/PSP-Arkfive/ARK-5/wiki/Custom-Firmware-Settings).
 
 
 # Plugin Manager
