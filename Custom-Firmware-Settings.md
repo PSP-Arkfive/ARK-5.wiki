@@ -25,10 +25,12 @@ The regular USB charge setting only works when the console is in USB mode in the
 
 # CPU Clock in Game
 Change the CPU clock speed (in MHz) when in-game. Any value above 333MHz is overclocking and can have varying effects on stability.
+<p>The higher the clock speed the more battery is consumed.
 
 
 # CPU Clock in XMB
 Change the CPU clock speed (in MHz) when in the XMB. Any value above 333MHz is overclocking and can have varying effects on stability.
+<p>The higher the clock speed the more battery is consumed.
 
 
 # Overclock Values
@@ -64,5 +66,100 @@ Enables a cache that helps speed up memory stick access by reducing amount of I/
 
 
 # Inferno Cache
-Enables a cache for the Inferno ISO driver, helps reduce I/O access.
+Enables a cache for the Inferno ISO driver, helps reduce I/O access. The configuration allows changing the replacement policy (or disable the cache entirely).
+<p>Size of the cache is determined by the CFW and cannot be changed by the user, this is for stability purposes.
 
+- Off: disable the cache.
+- LRU: Least Recently Used policy.
+- RR: Random Replacement policy.
+
+
+# Disable PSP Go Pause
+Prevents using the PSP Go pause feature. This is automatically turned on by the CFW when extra ram is being given to the user partition.
+
+
+# Old Plugins on ef0
+Patches plugins to access internal memory on PSP Go instead of memory stick. Makes old plugins compatible with PSP Go.
+
+
+# Prevent hibernation deletion on PSP Go
+Prevents hibernation (paused game) from being deleted.
+
+
+# Skip Sony logos
+Skips Sony logos and animations when booting the console and/or a game.
+
+- Disabled: stock behavior (both coldboot and gameboot are displayed).
+- Enabled: both coldboot and gameboot are skipped.
+- GameBoot: only skip gameboot animation.
+- ColdBoot: only skip coldboot animation.
+
+
+# Hide PIC0 and PIC1"
+Hides background images that games have when hovering over them in the XMB. This reduces I/O and thus speeds up the UI.
+
+- Disabled: do not hide any of them, stock behavior.
+- Enabled: hide both.
+- PIC0: hide PIC0.PNG only.
+- PIC1: hide PIC1.PNG only.
+
+
+# Hide MAC Address
+Hide the console's MAC address in the system information section.
+
+
+# Hide DLC
+Hide DLC entries in the XMB's game section. DLC entries are not bootable and the XMB wastes time displaying them.
+
+
+# Turn off LEDs
+Completely turn off all of the console's LEDs, can help reduce battery consumption and help playing in the dark.
+
+
+# Disable UMD Drive
+Completely disables the UMD drive, prevents it from being used and accessed by the system.
+<p>Can help with consoles that have a broken UMD drive.
+
+
+# Disable Internal Storage
+Completely disables the PSP Go's Internal Memory, prevents it from being used and accessed by the system.
+<p>Can help with consoles that have a broken Internal Memory.
+
+
+# Disable Analog Stick
+Completely disable any analog stick input, helpful for consoles with very bad stick drift.
+
+
+# Vita-style mute
+Allows muting the console by holding both Volume Up and Volume Down keys like on PS Vita.
+<p>Useful for PSP Street that has no Note button.
+
+
+# UMD Region
+Temporarily changes the UMD drive region to allow playback of region locked UMDs (very common in the UMD Video format).
+
+
+# VSH Region
+Temporarily changes the console's region, which can unlock certain apps only available to some regions.
+
+
+# Confirm Button
+Changes the button used for confirmation (X or Circle). This setting is applied system-wide.
+
+
+# Battery Convert
+Converts the console's battery to and from a Pandora Battery.
+<p>Only doable on consoles that are capable of writing to the battery's EEPROM (1K and very early 2K models).
+
+
+# QA Flags
+Enables the QA flags like testkits and devkits have.
+<p>This makes the Debug menu appear in the XMB, though it is largely useless on retail models.
+
+
+# Delete PSP Go Pause
+Forces the deletion of PSP Go's hibernation (paused game), bypassing the setting that prevents its deletion.
+
+
+# Reset Settings
+Resets ARK and the launcher's settings to default values.
